@@ -1,0 +1,8 @@
+matplotlib==2.2.3
+numpy==1.15.4
+python-dateutil==2.7.5
+pytz==2018.9
+six==1.12.0
+cycler==0.10.0
+kiwisolver==1.0.1
+pyparsing==2.3.1
